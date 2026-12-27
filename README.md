@@ -15,7 +15,7 @@ Connectez votre compte Apple Music, ajoutez vos dossiers de musique, ou les deux
 <td width="50%"><img src="images/theme-encre.webp" alt="Le thème Encre"><br><b>Encre</b> : presque noir, la couleur reste discrète</td>
 </tr>
 <tr>
-<td><img src="images/theme-glace.webp" alt="Le thème Glace"><br><b>Glace</b> : des surfaces de verre et des couleurs vives</td>
+<td><img src="images/theme-glace.webp" alt="Le thème Glace"><br><b>Glace</b> : du verre, qui laisse deviner votre fond d’écran</td>
 <td><img src="images/theme-jour.webp" alt="Le thème Jour"><br><b>Jour</b> : clair, avec des teintes douces</td>
 </tr>
 </table>
