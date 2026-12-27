@@ -1,4 +1,4 @@
-<p align="center"><img src="images/logo.png" width="112" alt=""></p>
+<p align="center"><img src="images/icone-monochrome.png" width="112" alt=""></p>
 <h1 align="center">Sona</h1>
 <p align="center">Un lecteur de musique pour Windows. Apple Music et vos fichiers, au même endroit.</p>
 <p align="center"><a href="https://github.com/Ziaceyy/sona-releases/releases/latest/download/Sona-setup.exe"><b>Télécharger Sona</b></a> · <a href="https://github.com/Ziaceyy/sona-releases/releases/latest">Nouveautés</a> · <a href="#toutes-les-options">Toutes les options</a></p>
@@ -6,6 +6,15 @@
 ![L’accueil de Sona](images/accueil.webp)
 
 Connectez votre compte Apple Music, ajoutez vos dossiers de musique, ou les deux. La fenêtre prend les couleurs de la pochette en cours.
+
+## Pourquoi Sona existe
+
+Tout est parti de l’application Apple Music pour Windows. Elle a souvent des problèmes de serveur, et la musique peut rester indisponible pendant des heures. Sona est né pour avoir un lecteur sur lequel compter.
+
+- **Ne pas dépendre d’une seule source.** Sona passe par le site d’Apple Music, pas par son application Windows. Et vos propres fichiers se lisent toujours, même si Apple est en panne.
+- **Réunir les bonnes idées.** Chaque service de streaming garde ses options pour lui. Sona les rassemble : pochettes animées, paroles mot par mot, égaliseur, statistiques d’écoute, télécommande, statut Discord.
+- **Être ouvert aux développeurs.** Une API locale et des extensions permettent de piloter Sona depuis un autre programme, ou de créer son propre overlay.
+- **Rester léger.** Un lecteur de musique ne devrait pas peser sur le PC. Avec vos fichiers et la fenêtre fermée, Sona prend environ 15 Mo de mémoire et 0,04 % du processeur (mesuré sur un Ryzen 7 9700X). Avec Apple Music, il faut compter plus, environ 550 Mo, car la page d’Apple reste ouverte en arrière-plan.
 
 ## Quatre thèmes
 
