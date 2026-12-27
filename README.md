@@ -5,18 +5,46 @@
 
 ![L’accueil de Sona](images/accueil.webp)
 
-Connectez votre compte Apple Music, ajoutez vos dossiers de musique, ou les deux. La fenêtre prend les couleurs de la pochette en cours.
+Connectez votre compte Apple Music, ajoutez vos dossiers de musique, ou les deux. La fenêtre prend les couleurs de la pochette en cours, et sa lumière suit les basses.
 
 ## Pourquoi Sona existe
 
 Tout est parti de l’application Apple Music pour Windows. Elle a souvent des problèmes de serveur, et la musique peut rester indisponible pendant des heures. Sona est né pour avoir un lecteur sur lequel compter.
 
 - **Ne pas dépendre d’une seule source.** Sona passe par le site d’Apple Music, pas par son application Windows. Et vos propres fichiers se lisent toujours, même si Apple est en panne.
-- **Réunir les bonnes idées.** Chaque service de streaming garde ses options pour lui. Sona les rassemble : pochettes animées, paroles mot par mot, égaliseur, statistiques d’écoute, télécommande, statut Discord.
+- **Réunir les bonnes idées.** Chaque service de streaming garde ses options pour lui. Sona les rassemble : pochettes animées, paroles mot par mot, égaliseur, statistiques d’écoute, récaps, radios, télécommande, statut Discord.
 - **Être ouvert aux développeurs.** Une API locale et des extensions permettent de piloter Sona depuis un autre programme, ou de créer son propre overlay.
 - **Rester léger.** Un lecteur de musique ne devrait pas peser sur le PC. Avec vos fichiers et la fenêtre fermée, Sona prend environ 15 Mo de mémoire et 0,04 % du processeur (mesuré sur un Ryzen 7 9700X). Avec Apple Music, il faut compter plus, environ 550 Mo, car la page d’Apple reste ouverte en arrière-plan.
 
+## Tout Apple Music, dans Sona
+
+- **Découvrir** : les nouveautés, les catégories, les classements et les radios d’Apple Music, avec vos recommandations quand votre compte est connecté.
+- **Chercher** (`Ctrl K`) : titres, artistes, albums, playlists et radios, même absents de votre bibliothèque. Un clic droit sur un résultat donne ses actions.
+- **Pages d’artiste** : tous les morceaux, albums, singles et EP.
+- **Vos playlists** : ajoutez un titre dans Sona, il l’est aussi sur votre compte Apple. Changez leur image, y compris avec un GIF ; elle reste dans Sona.
+
+## Des radios pour chaque moment
+
+Choisissez une ambiance : Sona réunit une cinquantaine de titres à partir de ce que vous aimez.
+
+![Les radios par ambiance](images/radios.webp)
+
+Un clic droit sur un titre, un album, un artiste ou une playlist crée aussi une radio du même style et du même tempo. Et en bas de vos playlists, Sona suggère cinq titres dans la même ambiance, à ajouter d’un clic.
+
+## Votre récap, chaque mois et chaque année
+
+Temps d’écoute, artiste, titre et album préférés, découvertes, jours d’affilée. Tout est calculé sur votre PC, à n’importe quel moment de l’année.
+
+![Le récap du mois](images/recap.webp)
+![Le détail du récap](images/recap-bas.webp)
+
+Il se partage en image, au format story ou post. Un titre aussi.
+
+<p align="center"><img src="images/recap-image.webp" width="300" alt="Le récap en image"></p>
+
 ## Quatre thèmes
+
+Sona peut aussi passer du clair au sombre à vos horaires, ou selon le soleil. Le grain et les arrondis se règlent.
 
 <table>
 <tr>
@@ -49,13 +77,17 @@ Elles défilent à côté de l’album, mot par mot quand Apple Music le propose
 
 ![Un album et ses paroles](images/album.webp)
 
+Sous un titre étranger, Sona peut écrire la traduction française. Elle se fait sur votre PC, et s’active dans les réglages.
+
+![Les paroles traduites, en plein écran](images/traduction.webp)
+
 En plein écran, il ne reste que la pochette et les paroles. Sur un deuxième écran aussi.
 
 ![Le plein écran](images/plein-ecran.webp)
 
 ## La barre de lecture où vous voulez
 
-En bas avec une pochette petite, moyenne ou grande, ou en haut de la fenêtre.
+En bas avec une pochette petite, moyenne ou grande, ou en haut de la fenêtre. Le menu de gauche se réduit à ses icônes, et le volet de droite se ferme.
 
 ![La barre de lecture en haut](images/barre-en-haut.webp)
 
@@ -77,9 +109,13 @@ Scannez le QR code affiché par Sona, sur le même Wi-Fi. Il n’y a rien à ins
 
 ## Ce que vous écoutez
 
-Temps d’écoute, jours et heures, sur 7 jours, 30 jours, un an ou depuis le début. Cet historique reste sur votre PC.
+Temps d’écoute, jours et heures, sur 7 jours, 30 jours, un an ou depuis le début. Importez tout votre historique Apple Music, depuis l’ouverture de votre compte, et retrouvez Apple Music Replay. Cet historique reste sur votre PC.
 
 ![La page Écoutes](images/ecoutes.webp)
+
+## Vos données, en sécurité
+
+Likes, écoutes, playlists, images et réglages tiennent dans un seul fichier, à exporter puis à importer sur un autre PC. Sona en fait aussi une copie chaque jour et garde les 7 dernières.
 
 ## Toutes les options
 
@@ -92,24 +128,37 @@ Tout se règle dans **Réglages**, en bas à gauche.
 
 | Option | Ce qu’elle fait |
 |---|---|
-| Thème | Nuit, Encre, Glace ou Jour |
-| Couleur de thème | Safran, Argent ou Rubis, quand aucune pochette ne donne sa couleur |
-| Couleurs de la pochette | La fenêtre suit la pochette en cours |
-| Couleurs de la page affichée | Un album, un artiste ou une playlist ouverts donnent leur propre couleur |
-| Barre de lecture | En bas ou en haut |
-| Pochette de la barre | Petite, moyenne ou grande, avec la barre en bas |
 | Langue | Français ou anglais |
-| Rubriques de la barre de gauche | Masquer celles qui ne vous servent pas |
-| Pochettes animées d’Apple Music | Dans « À suivre », dans la barre de lecture, ou les deux |
+| Notification à chaque titre | Une notification Windows au changement de titre |
 | Lancer au démarrage de Windows | Sona s’ouvre avec le PC |
 | Garder la musique quand la fenêtre est fermée | La lecture continue en arrière-plan |
 | Libérer la mémoire de l’interface | Une fois la fenêtre fermée |
-| Notification à chaque titre | Une notification Windows au changement de titre |
+| Mises à jour automatiques | Activées par défaut ; Sona montre ensuite ce qui a changé |
+| Raccourcis | Lecture, suivant, précédent, volume, favori, mini-lecteur, ouvrir Sona : actifs dans tout Windows |
+
+</details>
+
+<details open>
+<summary><b>Apparence et interface</b></summary>
+
+| Option | Ce qu’elle fait |
+|---|---|
+| Thème | Nuit, Encre, Glace ou Jour |
+| Clair le jour, sombre la nuit | À vos horaires, ou selon le lever et le coucher du soleil |
+| Couleur de thème | Safran, Argent ou Rubis, quand aucune pochette ne donne sa couleur |
+| Couleurs de la pochette | La fenêtre suit la pochette en cours |
+| Couleurs de la page affichée | Un album, un artiste ou une playlist ouverts donnent leur propre couleur |
+| Fond au rythme de la musique | La pochette floutée tourne lentement et réagit aux basses |
+| Arrondis | Forts, légers ou infimes, dans toute l’interface |
+| Grain | Peu, normal ou beaucoup |
+| Barre de lecture | En bas ou en haut |
+| Pochette de la barre | Petite, moyenne ou grande, avec la barre en bas |
+| Rubriques de la barre de gauche | Masquer celles qui ne vous servent pas |
+| Pochettes animées d’Apple Music | Dans « À suivre », dans la barre de lecture, ou les deux |
 | Mode performance | Coupe les animations et les recherches en arrière-plan |
 | Réduire les animations | Des transitions plus sobres |
 | Animation d’ouverture | À chaque lancement, ou seulement après une mise à jour |
-| Son de l’animation d’ouverture | Activé ou non |
-| Mises à jour automatiques | Activées par défaut |
+| Son de l’animation d’ouverture | Coupé par défaut |
 
 </details>
 
@@ -119,7 +168,7 @@ Tout se règle dans **Réglages**, en bas à gauche.
 | Option | Ce qu’elle fait |
 |---|---|
 | Fichiers : dossiers | Ajouter ou retirer des dossiers, suivre leurs changements, les relire |
-| Apple Music : compte | Se connecter, se déconnecter, synchroniser |
+| Apple Music : compte | Se connecter, se reconnecter, se déconnecter, synchroniser |
 | Apple Music : nouveautés | Vérifier toutes les 15 minutes, toutes les heures, toutes les 6 heures ou une fois par jour |
 | Sortie | Celle de Windows, ou un appareil précis |
 | Même volume pour tous les titres | Pour vos fichiers |
@@ -136,18 +185,18 @@ Tout se règle dans **Réglages**, en bas à gauche.
 | Sources | Fichiers .lrc, paroles dans le morceau, Apple Music, LRCLIB : à activer et à classer |
 | Chercher les paroles à l’avance | Pour toute la bibliothèque |
 | Grand texte | Des paroles plus grandes |
+| Traduire les paroles en français | Sous chaque ligne d’un titre étranger, coupé par défaut. La première fois, Sona télécharge 25 à 50 Mo par langue |
 | Tout chercher à nouveau | Repartir de zéro |
 
 </details>
 
 <details open>
-<summary><b>Télécommande, raccourcis et Discord</b></summary>
+<summary><b>Télécommande, Discord et extensions</b></summary>
 
 | Option | Ce qu’elle fait |
 |---|---|
 | Télécommande | L’autoriser sur le réseau local, ajouter un appareil, retirer un accès |
 | API locale | Piloter Sona depuis un autre programme, avec un jeton et des permissions |
-| Raccourcis | Lecture, suivant, précédent, volume, favori, mini-lecteur, ouvrir Sona : actifs dans tout Windows |
 | Discord | Afficher ce que vous écoutez |
 | Discord : votre profil | « Écoute Sona » ou « Écoute Apple Music » ; titre, artiste ou nom à côté du pseudo |
 | Discord : détails | Pochette, album, progression, masquer en pause |
@@ -156,14 +205,16 @@ Tout se règle dans **Réglages**, en bas à gauche.
 </details>
 
 <details open>
-<summary><b>Confidentialité</b></summary>
+<summary><b>Données</b></summary>
 
 | Option | Ce qu’elle fait |
 |---|---|
+| Sauvegarde automatique | Une par jour, les 7 dernières sont gardées |
+| Vos données Sona | Les exporter dans un fichier, ou en importer un |
 | Garder l’historique d’écoute | Sur cet ordinateur uniquement |
 | Historique et statistiques | Les effacer |
 | Journaux techniques | Ouvrir leur dossier |
-| Toutes les données de Sona | Tout effacer, sans toucher à vos fichiers musicaux |
+| Toutes les données de Sona | Tout effacer, sans toucher à vos fichiers musicaux. La désinstallation le propose aussi |
 
 </details>
 
@@ -180,8 +231,8 @@ Il faut Windows 11, et un abonnement Apple Music pour écouter Apple Music. Vos 
 ## Bon à savoir
 
 - **Votre mot de passe** : vous vous connectez sur la page d’Apple, Sona ne le voit pas.
-- **Votre bibliothèque Apple Music n’est jamais modifiée.** Les favoris et playlists créés dans Sona restent dans Sona.
-- **Vos données restent sur votre PC.** Il n’y a pas de serveur Sona. Pour trouver des paroles, Sona peut envoyer le titre, l’artiste et la durée à LRCLIB ; cela se coupe dans les réglages.
+- **Votre compte Apple Music** : la seule chose que Sona y change, c’est l’ajout d’un titre à une de vos playlists Apple Music, quand vous le demandez. Les favoris, les images et les playlists créés dans Sona restent dans Sona.
+- **Vos données restent sur votre PC.** Il n’y a pas de serveur Sona. Pour trouver des paroles, Sona peut envoyer le titre, l’artiste et la durée à LRCLIB ; cela se coupe dans les réglages. Leur traduction se fait sur votre PC, avec le moteur de Firefox.
 - **Pas d’écoute hors ligne ni de Lossless pour Apple Music** : le site d’Apple, par lequel passe Sona, ne le permet pas.
 - **Si Apple change son site**, cette partie peut cesser de marcher le temps d’une mise à jour. Vos fichiers n’en dépendent pas.
 
