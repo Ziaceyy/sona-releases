@@ -114,7 +114,7 @@ Le mini-lecteur reste au-dessus des autres fenêtres.
 
 Scannez le QR code affiché par Sona, sur le même Wi-Fi. Il n’y a rien à installer sur le téléphone. Ajoutez la télécommande à l’écran d’accueil, et elle s’ouvre comme une application. Si le pare-feu de Windows la bloque, Sona vous le dit et propose de l’autoriser.
 
-Elle ne fait pas que lire et passer les titres. Vous y réglez le PC : les fondus, l’égaliseur au doigt avec tous ses presets, le thème et les couleurs. Vous y triez vos playlists, le même choix des deux côtés, et vous y activez l’aléatoire intelligent. Le titre en cours devient aussi une image à publier, en story ou en post, avec ou sans vos statistiques.
+Elle ne fait pas que lire et passer les titres. Vous y réglez le PC : les fondus, l’égaliseur au doigt avec tous ses presets, le mode radio, le thème et les couleurs. Vous y triez vos playlists, le même choix des deux côtés, et vous y activez l’aléatoire intelligent. Le titre en cours devient aussi une image à publier, en story ou en post, avec ou sans vos statistiques.
 
 <p align="center"><img src="images/telecommande.webp" width="260" alt="La télécommande"> &nbsp; <img src="images/telecommande-paroles.webp" width="260" alt="Les paroles sur la télécommande"></p>
 
@@ -123,6 +123,8 @@ Elle ne fait pas que lire et passer les titres. Vous y réglez le PC : les fondu
 24 presets d’égaliseur, et les vôtres : bougez un point de la courbe, puis enregistrez.
 
 ![L’égaliseur](images/egaliseur.webp)
+
+Le **mode radio** donne à vos titres le son d’une station FM : un peu plus rapide, plus dense, plus percutant. Trois presets, de léger à volontairement excessif, ou vos propres réglages pour chacun des cinq effets.
 
 ## Ce que vous écoutez
 
@@ -195,6 +197,7 @@ Tout se règle dans **Réglages**, en bas à gauche. Une recherche vous mène au
 | Fondu entre les titres | De 1 à 12 secondes, ou aucun. Avec l’aléatoire intelligent, Sona choisit la durée |
 | Fondu quand vous passez un titre | De 0 à 2 secondes |
 | Son mono | Le même son dans les deux oreilles |
+| Mode radio | Coupé par défaut. Presets Léger, Radio, Abusé et Personnalisé ; vitesse, basses et aigus, compression, compression par bande et saturation se règlent |
 
 </details>
 
