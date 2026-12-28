@@ -14,7 +14,7 @@ Tout est parti de l’application Apple Music pour Windows. Elle a souvent des p
 - **Ne pas dépendre d’une seule source.** Sona passe par le site d’Apple Music, pas par son application Windows. Et vos propres fichiers se lisent toujours, même si Apple est en panne.
 - **Réunir les bonnes idées.** Chaque service de streaming garde ses options pour lui. Sona les rassemble : mélange façon DJ, pochettes animées, paroles mot par mot, égaliseur, statistiques d’écoute, récaps, radios, télécommande, statut Discord.
 - **Être ouvert aux développeurs.** Une API locale et des extensions permettent de piloter Sona depuis un autre programme, ou de créer son propre overlay.
-- **Rester léger.** Un lecteur de musique ne devrait pas peser sur le PC. Avec vos fichiers et la fenêtre fermée, Sona prend environ 15 Mo de mémoire et 0,04 % du processeur (mesuré sur un Ryzen 7 9700X). Avec Apple Music, il faut compter plus, environ 550 Mo, car la page d’Apple reste ouverte en arrière-plan.
+- **Rester léger.** Un lecteur de musique ne devrait pas peser sur le PC. Avec vos fichiers, sur un Ryzen 7 9700X, Sona prend environ 1 % du processeur et 600 Mo de mémoire pendant la lecture, fenêtre ouverte avec toutes ses animations. Fenêtre fermée, il descend à 0,02 % et 30 Mo. Avec Apple Music, la fenêtre fermée demande plus de mémoire, environ 550 Mo, car la page d’Apple reste ouverte en arrière-plan.
 
 ## Tout Apple Music, dans Sona
 
@@ -72,9 +72,9 @@ Sona peut aussi passer du clair au sombre à vos horaires, ou selon le soleil. L
 </tr>
 </table>
 
-## Trois couleurs
+## Six couleurs
 
-Quand rien ne joue, Sona prend la couleur que vous avez choisie. Elle s’applique aussi à l’animation d’ouverture et à la télécommande. Le thème Glace garde la sienne, neutre.
+Safran, Argent, Rubis, et trois couleurs inspirées des applications de musique : Apple Music, Spotify et Deezer. Sona prend celle que vous avez choisie quand rien ne joue, ou tout le temps si vous coupez les couleurs de la pochette. Elle s’applique aussi à l’animation d’ouverture et à la télécommande. Le thème Glace garde la sienne, neutre.
 
 <table>
 <tr>
@@ -161,7 +161,7 @@ Tout se règle dans **Réglages**, en bas à gauche. Une recherche vous mène au
 |---|---|
 | Thème | Nuit, Encre, Glace ou Jour |
 | Clair le jour, sombre la nuit | À vos horaires, ou selon le lever et le coucher du soleil |
-| Couleur de thème | Safran, Argent ou Rubis, quand aucune pochette ne donne sa couleur |
+| Couleur de thème | Safran, Argent, Rubis, Apple Music, Spotify ou Deezer, quand aucune pochette ne donne sa couleur |
 | Couleurs de la pochette | La fenêtre suit la pochette en cours |
 | Couleurs de la page affichée | Un album, un artiste ou une playlist ouverts donnent leur propre couleur |
 | Fond au rythme de la musique | La pochette floutée tourne lentement et réagit aux basses |
