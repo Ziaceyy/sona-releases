@@ -67,7 +67,7 @@ Sona peut aussi passer du clair au sombre à vos horaires, ou selon le soleil. L
 <td width="50%"><img src="images/theme-encre.webp" alt="Le thème Encre"><br><b>Encre</b> : presque noir, la couleur reste discrète</td>
 </tr>
 <tr>
-<td><img src="images/theme-glace.webp" alt="Le thème Glace"><br><b>Glace</b> : du verre, qui laisse deviner votre fond d’écran</td>
+<td><img src="images/theme-glace.webp" alt="Le thème Glace"><br><b>Glace</b> : du verre, qui laisse deviner votre fond d’écran. En <b>Glace noire</b>, il devient presque noir, en noir et blanc</td>
 <td><img src="images/theme-jour.webp" alt="Le thème Jour"><br><b>Jour</b> : clair, avec des teintes douces</td>
 </tr>
 </table>
@@ -160,6 +160,7 @@ Tout se règle dans **Réglages**, en bas à gauche. Une recherche vous mène au
 | Option | Ce qu’elle fait |
 |---|---|
 | Thème | Nuit, Encre, Glace ou Jour |
+| Glace noire | Avec le thème Glace : une vitre presque noire, en noir et blanc |
 | Clair le jour, sombre la nuit | À vos horaires, ou selon le lever et le coucher du soleil |
 | Couleur de thème | Safran, Argent, Rubis, Apple Music, Spotify ou Deezer, quand aucune pochette ne donne sa couleur |
 | Couleurs de la pochette | La fenêtre suit la pochette en cours |
