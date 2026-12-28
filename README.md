@@ -12,7 +12,7 @@ Connectez votre compte Apple Music, ajoutez vos dossiers de musique, ou les deux
 Tout est parti de l’application Apple Music pour Windows. Elle a souvent des problèmes de serveur, et la musique peut rester indisponible pendant des heures. Sona est né pour avoir un lecteur sur lequel compter.
 
 - **Ne pas dépendre d’une seule source.** Sona passe par le site d’Apple Music, pas par son application Windows. Et vos propres fichiers se lisent toujours, même si Apple est en panne.
-- **Réunir les bonnes idées.** Chaque service de streaming garde ses options pour lui. Sona les rassemble : pochettes animées, paroles mot par mot, égaliseur, statistiques d’écoute, récaps, radios, télécommande, statut Discord.
+- **Réunir les bonnes idées.** Chaque service de streaming garde ses options pour lui. Sona les rassemble : mélange façon DJ, pochettes animées, paroles mot par mot, égaliseur, statistiques d’écoute, récaps, radios, télécommande, statut Discord.
 - **Être ouvert aux développeurs.** Une API locale et des extensions permettent de piloter Sona depuis un autre programme, ou de créer son propre overlay.
 - **Rester léger.** Un lecteur de musique ne devrait pas peser sur le PC. Avec vos fichiers et la fenêtre fermée, Sona prend environ 15 Mo de mémoire et 0,04 % du processeur (mesuré sur un Ryzen 7 9700X). Avec Apple Music, il faut compter plus, environ 550 Mo, car la page d’Apple reste ouverte en arrière-plan.
 
@@ -22,6 +22,21 @@ Tout est parti de l’application Apple Music pour Windows. Elle a souvent des p
 - **Chercher** (`Ctrl K`) : titres, artistes, albums, playlists et radios, même absents de votre bibliothèque. Un clic droit sur un résultat donne ses actions.
 - **Pages d’artiste** : tous les morceaux, albums, singles et EP.
 - **Vos playlists** : ajoutez un titre dans Sona, il l’est aussi sur votre compte Apple. Changez leur image, y compris avec un GIF ; elle reste dans Sona.
+- **Partager** : copiez le lien Apple Music d’un titre, d’un album, d’un artiste ou d’une playlist.
+
+## Les titres s’enchaînent vraiment
+
+- **Aléatoire intelligent** : cliquez deux fois sur le bouton aléatoire, une petite étoile apparaît. Sona range alors les titres selon leur tempo, leur tonalité, leur énergie et leur style, puis les mélange comme un DJ. Chaque passage tombe sur une mesure et dure de 1 à 12 secondes selon les morceaux. Quand il le faut, l’ancien titre se resserre pour laisser la place au nouveau.
+- **Fondu entre les titres** : la fin d’un titre et le début du suivant se superposent, avec Apple Music comme avec vos fichiers. Vous choisissez la durée, de 1 à 12 secondes.
+- **Pochettes qui fusionnent** : pendant le mélange, une pochette se transforme en la suivante, et les couleurs de la fenêtre suivent.
+
+Le mélange façon DJ se fait entre deux titres Apple Music, ou entre deux de vos fichiers.
+
+## Ajouter ce que vous entendez
+
+- **Reconnaître la musique** : un bouton écoute le son de votre PC, avec vos micros en renfort. Le titre trouvé rejoint la playlist « Mes sons Shazamés ». Seule une empreinte est envoyée à Shazam, jamais le son.
+- **Ajouter un son depuis YouTube** : collez un lien dans la recherche (`Ctrl K`), ou passez par Fichiers locaux. Sona remplit le titre, l’artiste et la pochette, vous coupez le début ou la fin, et le MP3 rejoint votre bibliothèque. Il n’y a rien à installer : la première fois, Sona se prépare seule (25 Mo).
+- **Pas de doublons** : quand vous ajoutez un titre à une playlist, Sona vous prévient s’il y est déjà. Vous pouvez annuler, ou l’ajouter quand même.
 
 ## Des radios pour chaque moment
 
@@ -97,7 +112,7 @@ Le mini-lecteur reste au-dessus des autres fenêtres.
 
 ## Votre téléphone en télécommande
 
-Scannez le QR code affiché par Sona, sur le même Wi-Fi. Il n’y a rien à installer sur le téléphone.
+Scannez le QR code affiché par Sona, sur le même Wi-Fi. Il n’y a rien à installer sur le téléphone. Ajoutez la télécommande à l’écran d’accueil, et elle s’ouvre comme une application. Si le pare-feu de Windows la bloque, Sona vous le dit et propose de l’autoriser.
 
 <p align="center"><img src="images/telecommande.webp" width="260" alt="La télécommande"> &nbsp; <img src="images/telecommande-paroles.webp" width="260" alt="Les paroles sur la télécommande"></p>
 
@@ -119,7 +134,7 @@ Likes, écoutes, playlists, images et réglages tiennent dans un seul fichier, �
 
 ## Toutes les options
 
-Tout se règle dans **Réglages**, en bas à gauche.
+Tout se règle dans **Réglages**, en bas à gauche. Une recherche vous mène au bon réglage : tapez un mot, avec ou sans accents.
 
 ![Les réglages](images/reglages.webp)
 
@@ -134,6 +149,7 @@ Tout se règle dans **Réglages**, en bas à gauche.
 | Garder la musique quand la fenêtre est fermée | La lecture continue en arrière-plan |
 | Libérer la mémoire de l’interface | Une fois la fenêtre fermée |
 | Mises à jour automatiques | Activées par défaut ; Sona montre ensuite ce qui a changé |
+| Notes de version | Ce qui a changé dans chaque version |
 | Raccourcis | Lecture, suivant, précédent, volume, favori, mini-lecteur, ouvrir Sona : actifs dans tout Windows |
 
 </details>
@@ -173,7 +189,9 @@ Tout se règle dans **Réglages**, en bas à gauche.
 | Sortie | Celle de Windows, ou un appareil précis |
 | Même volume pour tous les titres | Pour vos fichiers |
 | Égaliseur | Courbe, 24 presets, vos presets, préampli et limiteur contre la saturation |
-| Fondu entre les titres | Ne fonctionne pas pour le moment |
+| Fondu entre les titres | De 1 à 12 secondes, ou aucun. Avec l’aléatoire intelligent, Sona choisit la durée |
+| Fondu quand vous passez un titre | De 0 à 2 secondes |
+| Son mono | Le même son dans les deux oreilles |
 
 </details>
 
