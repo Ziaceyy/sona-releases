@@ -114,6 +114,8 @@ Le mini-lecteur reste au-dessus des autres fenêtres.
 
 Scannez le QR code affiché par Sona, sur le même Wi-Fi. Il n’y a rien à installer sur le téléphone. Ajoutez la télécommande à l’écran d’accueil, et elle s’ouvre comme une application. Si le pare-feu de Windows la bloque, Sona vous le dit et propose de l’autoriser.
 
+Elle ne fait pas que lire et passer les titres. Vous y réglez le PC : les fondus, l’égaliseur au doigt avec tous ses presets, le thème et les couleurs. Vous y triez vos playlists, le même choix des deux côtés, et vous y activez l’aléatoire intelligent. Le titre en cours devient aussi une image à publier, en story ou en post, avec ou sans vos statistiques.
+
 <p align="center"><img src="images/telecommande.webp" width="260" alt="La télécommande"> &nbsp; <img src="images/telecommande-paroles.webp" width="260" alt="Les paroles sur la télécommande"></p>
 
 ## Le son à votre goût
