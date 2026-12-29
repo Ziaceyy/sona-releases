@@ -96,9 +96,11 @@ Sous un titre étranger, Sona peut écrire la traduction française. Elle se fai
 
 ![Les paroles traduites, en plein écran](images/traduction.webp)
 
-En plein écran, il ne reste que la pochette et les paroles. Sur un deuxième écran aussi.
+En plein écran, il ne reste que la pochette et les paroles, sur la pochette floutée qui tourne au tempo du titre. Sur un deuxième écran aussi.
 
 ![Le plein écran](images/plein-ecran.webp)
+
+**Les paroles edit** vont plus loin : chaque mot entre en scène quand il est chanté, avec une police et des effets choisis selon la musique, aux couleurs de la pochette. En plein écran, tenez le bouton des paroles une seconde et demie, ou appuyez sur `E`. Il faut un titre calé mot par mot ; sur les autres, les paroles normales reviennent, et l’edit repart seul au prochain titre qui s’y prête.
 
 ## La barre de lecture où vous voulez
 
@@ -124,7 +126,7 @@ Elle ne fait pas que lire et passer les titres. Vous y réglez le PC : les fondu
 
 ![L’égaliseur](images/egaliseur.webp)
 
-Le **mode radio** donne à vos titres le son d’une station FM : un peu plus rapide, plus dense, plus percutant. Trois presets, de léger à volontairement excessif, ou vos propres réglages pour chacun des cinq effets.
+Le **mode radio** donne à vos titres le son d’une station FM : un peu plus rapide, plus dense, plus percutant. Trois presets, Léger, Radio et Intense, ou vos propres réglages pour chacun des cinq effets.
 
 ## Ce que vous écoutez
 
@@ -197,7 +199,7 @@ Tout se règle dans **Réglages**, en bas à gauche. Une recherche vous mène au
 | Fondu entre les titres | De 1 à 12 secondes, ou aucun. Avec l’aléatoire intelligent, Sona choisit la durée |
 | Fondu quand vous passez un titre | De 0 à 2 secondes |
 | Son mono | Le même son dans les deux oreilles |
-| Mode radio | Coupé par défaut. Presets Léger, Radio, Abusé et Personnalisé ; vitesse, basses et aigus, compression, compression par bande et saturation se règlent |
+| Mode radio | Coupé par défaut. Presets Léger, Radio, Intense et Personnalisé ; vitesse, basses et aigus, compression, compression par bande et saturation se règlent |
 
 </details>
 
