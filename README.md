@@ -14,7 +14,9 @@ Tout est parti de l’application Apple Music pour Windows. Elle a souvent des p
 - **Ne pas dépendre d’une seule source.** Sona passe par le site d’Apple Music, pas par son application Windows. Et vos propres fichiers se lisent toujours, même si Apple est en panne.
 - **Réunir les bonnes idées.** Chaque service de streaming garde ses options pour lui. Sona les rassemble : mélange façon DJ, pochettes animées, paroles mot par mot, égaliseur, statistiques d’écoute, récaps, radios, télécommande, statut Discord.
 - **Être ouvert aux développeurs.** Une API locale et des extensions permettent de piloter Sona depuis un autre programme, ou de créer son propre overlay.
-- **Rester léger.** Un lecteur de musique ne devrait pas peser sur le PC. Avec vos fichiers, sur un Ryzen 7 9700X, Sona prend environ 1 % du processeur et 600 Mo de mémoire pendant la lecture, fenêtre ouverte avec toutes ses animations. Fenêtre fermée, il descend à 0,02 % et 30 Mo. Avec Apple Music, la fenêtre fermée demande plus de mémoire, environ 550 Mo, car la page d’Apple reste ouverte en arrière-plan.
+- **Rester léger.** Avec vos fichiers, sur un Ryzen 7 9700X, Sona prend environ 170 Mo de mémoire et 1 % du processeur pendant la lecture, fenêtre ouverte. Fermez la fenêtre : la musique continue, avec 16 Mo et 0,05 % du processeur. Avec Apple Music, la page d’Apple s’ajoute en arrière-plan : comptez environ 550 Mo, fenêtre ouverte. Elle se referme deux minutes après la dernière écoute.
+
+![De la version 1.0.20 à la 1.0.36 : 273 puis 172 Mo de mémoire, 1,7 puis 0,9 % du processeur](images/performances.webp)
 
 ## Tout Apple Music, dans Sona
 
